@@ -1,0 +1,156 @@
+@font-face {
+    font-family: 'OdinFont';
+    src: url(Norsebold.otf);
+}
+
+body {
+    display: flex;
+    margin: 0;
+}
+
+div { 
+    display: flex;
+    flex-direction: column;
+}
+
+div#leftDiv { 
+    display: flex;
+    flex: 1.5;
+    position: relative;
+    
+}
+
+div#rightDiv { 
+    box-sizing: border-box;
+    flex: 2;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#darkbck {
+    box-sizing: border-box;
+    background-color: rgba(0, 0,  0, 0.7);
+    position: absolute;
+    top: 25%;
+    width: 100%;
+    height: 20%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    padding: 20px;
+}
+
+div#logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    color: white;
+    font-family: 'OdinFont';
+}
+
+#odinLogo {
+   width: auto;
+}
+
+#photoCredit {
+    position: absolute;
+    top: 95%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 5px;
+}
+
+a {
+    color: white;
+}
+
+#topDiv {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding-top: 75px;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-left: 50px;
+    padding-right: 100px;
+    background-color: honeydew;
+}
+
+#formContainer {
+    flex: 1;
+    padding-left: 50px;
+    padding-right: 100px;
+
+}
+
+#btmDiv {
+    background-color: honeydew;
+    flex: 1;
+    box-sizing: border-box;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 100px;
+}
+
+div#name {
+    display: flex;
+}
+
+form {
+    display: flex;
+    width: 100%;
+    gap: 100px;    
+}
+
+input {
+    box-sizing: border-box;
+    margin-bottom: 12px;
+    width: 250px;
+    border-radius: 5px;
+    height: 30px;
+    border: 1px solid grey;
+}
+   
+button {
+    background-color: #596d48;
+    color: white;
+    width: 225px;
+    border-radius: 8px;
+    height: 50px;
+}
+
+a#login {
+    color: #596d48;
+}
+
+a#login:hover {
+    color: darkgray;
+}
+
+button:hover {
+    border-color: white;
+    cursor: pointer;
+}
+
+input:focus {
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid blue;
+    box-shadow: 0 0 5px black;
+}
+
+#pWord:user-invalid, #pWordConf:user-invalid {  
+    border: 2px solid red;
+}
+
